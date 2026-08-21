@@ -1,0 +1,46 @@
+# Virtualenv
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+
+# Crawl4AI / Playwright local caches (if ever created in-repo)
+.crawl4ai/
+.playwright/
+playwright-browsers/
+
+# Downloaded site archives (one folder per hostname)
+sites/
+site/
+
+# Site-specific crawl scripts (keep sample_crawl.py tracked)
+/crawl_*
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+*.code-workspace
+
+# Logs / temp
+*.log
+tmp/
+temp/
+.cache/
